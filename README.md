@@ -22,6 +22,7 @@ A nightly log with no drinks = "logged, no alcohol". No log = unknown (excluded 
 - `src/model/`  types, drink → standard-drink math, dates, workout intensity, night join (pure, tested)
 - `src/data/`   Dexie database, repository, backup import/export, demo data generator
 - `src/import/` Garmin import: zip streaming (`read.ts`), record detection + parsing (`garmin.ts`), merge rules (`apply.ts`)
+- `src/analysis/` stats (t intervals, Welch, OLS) and insight logic, tested against the demo data's built-in effects
 - `src/ui/`     screens: Log, History (+ manual sleep/workout forms), Insights (placeholder), Settings
 
 ## Roadmap
@@ -30,8 +31,9 @@ Goal: anyone opens a URL, adds it to their home screen, and it just works. No ac
 2. ✅ Garmin import (export zip / activities CSV), optional, for backfilling history
 3. ✅ Morning check-in (Today tab): sleep score + time, workout intensity, drinks, tags, all taps
 4. ✅ Installable web app: manifest, icons, offline service worker, persistent storage, install prompt
-   ⏳ Hosting at a public URL (see Deploy)
-5. Insights: comparisons, intensity × drinks heatmap, dose-response, regression
+   ✅ Hosted on GitHub Pages (see Deploy)
+5. ✅ Insights: "all else equal" regression (forest plot), alcohol and workout dose-response with 95% ranges,
+   workout × drinks heatmap; switchable measure (score / time / HRV / resting HR) and period
 6. Shareable result cards, onboarding
 Later / optional: personal Python sync helper (python-garminconnect) for detailed data;
 official "Connect with Garmin" if Garmin approves a developer application.

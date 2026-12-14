@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { ISODate } from './model/types';
 import { HistoryScreen } from './ui/screens/HistoryScreen';
 import { LogScreen } from './ui/screens/LogScreen';
-import { OverviewScreen } from './ui/screens/OverviewScreen';
+import { InsightsScreen } from './ui/screens/InsightsScreen';
 import { SettingsScreen } from './ui/screens/SettingsScreen';
 import { TodayScreen } from './ui/screens/TodayScreen';
 
@@ -40,7 +40,7 @@ export default function App() {
       <main>
         {tab === 'today' && <TodayScreen onOpenDrinks={setDrinksNight} />}
         {tab === 'history' && <HistoryScreen onOpenLog={setDrinksNight} />}
-        {tab === 'insights' && <OverviewScreen />}
+        {tab === 'insights' && <InsightsScreen />}
         {tab === 'settings' && <SettingsScreen />}
       </main>
       <nav className="tabbar" aria-label="Main">
