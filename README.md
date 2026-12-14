@@ -1,5 +1,7 @@
 # Sleep Factors
 
+**Live app:** https://mvstill84.github.io/sleep-factors/ (open on your phone, then Add to Home Screen)
+
 See how workouts, alcohol, late caffeine and stress affect your Garmin sleep.
 Installable web app; all data stays in your browser (IndexedDB). No accounts, no server.
 
